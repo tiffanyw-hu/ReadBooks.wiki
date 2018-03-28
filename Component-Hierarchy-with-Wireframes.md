@@ -1,1 +1,0 @@
-# Functional Component Hierarchy
