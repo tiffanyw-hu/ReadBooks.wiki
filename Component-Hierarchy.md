@@ -10,11 +10,11 @@
    + SessionsButtonsContainer + SessionButtons
      +State: session
 
-## Browse 
+## BrowseBooks
 + BooksContainer + BooksList
 + Components:
    + BookItem
-   + State: books[:id], users[:id]
+   + State: books[:id], users[:id], shelf[:id]
 
 ## Shelf
 + ShelfContainer + ShelfList 
@@ -26,4 +26,11 @@
 + UserSearchIndexContainer + UserSearchIndex
 + Components:
    +UserSearchIndexItem
+
+## Reviews
++ReviewContainer + ReviewList
++Components:
+   +ReviewItem
+   +State: review[:id], book[:id], users[:id]
+
 
