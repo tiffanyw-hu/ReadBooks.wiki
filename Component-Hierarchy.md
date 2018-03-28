@@ -8,7 +8,7 @@
 ## NavBar
 + Components:
    + SessionsButtonsContainer + SessionButtons
-     +State: session
+     + State: session
 
 ## BrowseBooks
 + BooksContainer + BooksList
@@ -25,7 +25,7 @@
 ## UsersSearch
 + UserSearchIndexContainer + UserSearchIndex
 + Components:
-   +UserSearchIndexItem
+   + UserSearchIndexItem
 
 ## Reviews
 + ReviewContainer + ReviewList
