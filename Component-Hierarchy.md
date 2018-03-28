@@ -5,4 +5,12 @@
      + MainPage
      + Footer 
 
-### NavBAr
+## NavBar
++ Components:
+   + SessionsButtonsContainer + SessionButtons
+     +State: session
+
+## Browse 
++ Components:
+   + BooksContainer + BooksList + BookItem
+   + State: books
