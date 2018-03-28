@@ -28,8 +28,8 @@
    +UserSearchIndexItem
 
 ## Reviews
-+ReviewContainer + ReviewList
-+Components:
++ ReviewContainer + ReviewList
++ Components:
    +ReviewItem
    +State: review[:id], book[:id], users[:id]
 
