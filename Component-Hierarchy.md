@@ -30,7 +30,7 @@
 ## Reviews
 + ReviewContainer + ReviewList
 + Components:
-   +ReviewItem
-   +State: review[:id], book[:id], users[:id]
+   + ReviewItem
+   + State: review[:id], book[:id], users[:id]
 
 
