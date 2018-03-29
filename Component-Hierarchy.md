@@ -1,36 +1,45 @@
 # React Component Hierarchy with Wireframe
 ## Functional Component Hierarchy
-+ Root 
-   + App
-     + MainPage
-     + Footer 
++ Root
+   + App 
+      + Header (2 states)
+      + Splash (sign in page)
+      + Browse
+      + Shelves 
+      + SideBar
+      + Book 
+        + Reviews 
 
-## NavBar
-+ Components:
-   + SessionsButtonsContainer + SessionButtons
-     + State: session
+## SplashHeader
+  + SessionButtonContainer + SessionButton
+  
+## Header 
+  + Home
+  + Browse
+  + SearchBar
+  + User
+  
+## SplashPage
+  + SignUpForm
+  + SplashHeader
+  + HorizontalBrowse 
 
-## BrowseBooks
-+ BooksContainer + BooksList
-+ Components:
-   + BookItem
-   + State: books[:id], users[:id], shelf[:id]
+## Browse 
+  + VerticalBrowse 
 
-## Shelf
-+ ShelfContainer + ShelfList 
-+ Components: 
-  + Shelf
-  + State: shelf[:id], users[:id]
+## Shelves
+  + ShelfEditForm
+  + ShelfShow 
 
-## UsersSearch
-+ UserSearchIndexContainer + UserSearchIndex
-+ Components:
-   + UserSearchIndexItem
-
-## Reviews
-+ ReviewContainer + ReviewList
-+ Components:
-   + ReviewItem
-   + State: review[:id], book[:id], users[:id]
-
+## SideBar
+  + ShelfStatus
+  + SearchBar
+  
+## Book 
+  + BookItem
+  + ShelfStatusEditForm
+  + Reviews
+     + ReviewForm
+     + ReviewShow
+     + Ratings
 
