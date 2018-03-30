@@ -40,3 +40,5 @@ created_at | datetime | not null
 updated_at | datetime | not null
 user_id | integer | not null, indexed, foreign key
 book_id | integer | not null, indexed, foreign key
+
+note: not sure how ratings are supposed to come in
