@@ -1,7 +1,6 @@
 # Schema Information
 
 ### user
-
 column name | data type | details
 | --- | --- | --- |
 id | integer | not null, primary key
@@ -16,3 +15,17 @@ updated_at | datetime | not null
 ### shelf
 column name | data type |  details
 | --- | --- | --- | 
+id | integer | not null, primary key
+name | string | not null
+user_id | integer | not null, indexed, foreign key
+
+### book
+column name | data type | details
+| --- | --- | --- |
+id | integer | not null, primary key
+title | string | not null
+author | string | not null
+user_id | integer | indexed, foreign key
+shelf_id | integer | indexed, foreign key
+status | boolean | not null
+
