@@ -28,4 +28,15 @@ author | string | not null
 user_id | integer | indexed, foreign key
 shelf_id | integer | indexed, foreign key
 status | boolean | not null
+img_url | string | not null
 
+### reviews
+column name | data type | etails
+| --- | --- | --- | 
+id | integer | not null, primary key
+title | string | not null
+body | string | not null
+created_at | datetime | not null
+updated_at | datetime | not null
+user_id | integer | not null, indexed, foreign key
+book_id | integer | not null, indexed, foreign key
