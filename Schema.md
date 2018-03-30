@@ -25,7 +25,6 @@ column name | data type | details
 id | integer | not null, primary key
 title | string | not null
 author | string | not null
-user_id | integer | indexed, foreign key
 shelf_id | integer | indexed, foreign key
 status | boolean | not null
 img_url | string | not null
