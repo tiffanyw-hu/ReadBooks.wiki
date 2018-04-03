@@ -30,17 +30,21 @@
 
 ## Shelves
   + ShelfEditForm
-  + ShelfShow 
+  + ShelfShow
+  + Reviews
 
 ## SideBar
   + ShelfStatus
   + SearchBar
+  + CurrentlyReadingShelf
+  + WantToReadShelf
   
 ## Book 
   + BookItem
   + ShelfStatusEditForm
   + Reviews
-     + ReviewForm
-     + ReviewShow
-     + Ratings
+
+## Reviews 
+  + ReviewsContainer + Component
+  + Ratings
 
