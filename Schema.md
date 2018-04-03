@@ -2,7 +2,7 @@
 
 ### user
 column name | data type | details
-| --- | --- | --- |
+| --------- | --------- | ------ |
 id | integer | not null, primary key
 username | string | not null, indexed, unique
 email | string | not null, indexed, unique
@@ -14,14 +14,14 @@ updated_at | datetime | not null
 
 ### shelf
 column name | data type |  details
-| --- | --- | --- | 
+| --------- | --------- | ------- | 
 id | integer | not null, primary key
 name | string | not null
 user_id | integer | not null, indexed, foreign key
 
 ### book
 column name | data type | details
-| --- | --- | --- |
+| --------- | --------- | ------ |
 id | integer | not null, primary key
 title | string | not null
 author | string | not null
@@ -31,7 +31,7 @@ img_url | string | not null
 
 ### reviews
 column name | data type | details
-| --- | --- | --- | 
+| --------- | --------- | ------ | 
 id | integer | not null, primary key
 title | string | not null
 body | string | not null
@@ -43,5 +43,8 @@ book_id | integer | not null, indexed, foreign key
 ### shelving
 column name | data type | details
 | ----------| --------- | ------- |
+id | integer | primary key
+book_id | integer | foreign key
+shelf_id | integer | foreign key
 
 note: not sure how ratings are supposed to come in
