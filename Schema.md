@@ -18,7 +18,7 @@ column name | data type |  details
 id | integer | not null, primary key
 name | string | not null
 user_id | integer | not null, indexed, foreign key
-shelving_id | integer | not null, indexed, foreign key
+shelving_id | integer | indexed, foreign key
 
 ### book
 column name | data type | details
