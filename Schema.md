@@ -45,7 +45,7 @@ book_id | integer | not null, indexed, foreign key
 column name | data type | details
 | ----------| --------- | ------- |
 id | integer | primary key
-book_id | integer | foreign key
-shelf_id | integer | foreign key
+book_id | integer | not null, foreign key
+shelf_id | integer | not null, foreign key
 
 note: not sure how ratings are supposed to come in
