@@ -1,6 +1,6 @@
 # Schema Information
 
-## `user`
+### `user`
 column name | data type | details
 | --------- | --------- | ------ |
 id | integer | not null, primary key
@@ -12,7 +12,7 @@ session_token | string | not null, indexed, unique
 created_at | datetime | not null
 updated_at | datetime | not null
 
-## `shelf`
+### `shelf`
 column name | data type |  details
 | --------- | --------- | ------- | 
 id | integer | not null, primary key
