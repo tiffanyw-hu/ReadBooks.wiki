@@ -56,5 +56,20 @@ entities: {
       }
     }
   }
+session: {
+    currentUser: {
+      id: 2,
+      username: "user1",
+      img_url: "/apath/for/img",
+      reviewId: [],
+      shelfId: [],
+    }
+  }
+ui: {
+    loading: true/false
+  },
+errors: {
+    session: ["Incorrect username/password combination"],
+  }
 }
 ```
