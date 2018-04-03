@@ -30,6 +30,13 @@ shelving_id | integer | indexed, foreign key
 status | boolean | not null
 img_url | string | not null
 
+### shelving
+column name | data type | details
+| ----------| --------- | ------- |
+id | integer | primary key
+book_id | integer | not null, foreign key
+shelf_id | integer | not null, foreign key
+
 ### reviews
 column name | data type | details
 | --------- | --------- | ------ | 
@@ -40,12 +47,5 @@ created_at | datetime | not null
 updated_at | datetime | not null
 user_id | integer | not null, indexed, foreign key
 book_id | integer | not null, indexed, foreign key
-
-### shelving
-column name | data type | details
-| ----------| --------- | ------- |
-id | integer | primary key
-book_id | integer | not null, foreign key
-shelf_id | integer | not null, foreign key
 
 note: not sure how ratings are supposed to come in
