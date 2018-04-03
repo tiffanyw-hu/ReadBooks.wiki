@@ -30,7 +30,7 @@ status | boolean | not null
 img_url | string | not null
 
 ### reviews
-column name | data type | etails
+column name | data type | details
 | --- | --- | --- | 
 id | integer | not null, primary key
 title | string | not null
@@ -39,5 +39,9 @@ created_at | datetime | not null
 updated_at | datetime | not null
 user_id | integer | not null, indexed, foreign key
 book_id | integer | not null, indexed, foreign key
+
+### shelving
+column name | data type | details
+| ----------| --------- | ------- |
 
 note: not sure how ratings are supposed to come in
