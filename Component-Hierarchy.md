@@ -18,11 +18,12 @@
   + Browse
   + SearchBar
   + User
+  + Shelf(called MyBooks)
   
 ## SplashPage
   + SignUpForm
   + SplashHeader
-  + HorizontalBrowse 
+  + BookDisplay 
 
 ## Browse 
   + VerticalBrowse 
