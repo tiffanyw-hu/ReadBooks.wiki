@@ -1,37 +1,24 @@
 ```js
 {
-	entities: {
-  	users: {
-    	1 : {
-      	id: 1,
-        username: "user1",
-        img_url: "/path",
-        shelf_id: [],
-        review_id: [],
-      }
-      2 : {
-      	id: 2,
-        username: "user2",
-        img_url: "/path",
-        shelf_id: [],
-        review_id: [],
-      }
-    }
+entities: {
     shelves : {
     	1: {
       	id: 1,
-        user_id: 2,
-        name: "has read"
+        userId: 2,
+        shelfName: "has read",
+        bookId: [],
       }
       2: {
       	id: 2,
-        user_id: 2,
-        name: "currently reading"
+        userId: 2,
+        shelfName: "currently reading",
+        bookId: [],
       }
       3: {
       	id: 3,
-        user_id: 2,
-        name: "want to read"
+        userId: 2,
+        shelfName: "want to read",
+        bookId: [],
       }
     }
     books: {
@@ -40,34 +27,32 @@
         title: "Crime and Punishment",
         author: "Fyodor Dostoyevsky",
         img_url: "/path",
-        review_id: [],
-        shelf_id: [],
-        status: true,
+        reviewId: [],
+        shelfId: [],
       }
       2: {
       	id: 2,
         title: "Left hand of Darkness",
         author: "Ursula LeGuin",
         img_url: "/path",
-        review_id: [],
-        shelf_id: [],
-        status: false,
+        reviewId: [],
+        shelfId: [],
       }
     }
     reviews: {
     	1: {
       	id: 1,
-        user_id: 2,
+        username: "",
         title: "title",
         body: "too hard, didn't read",
-        book_id: 1
+        bookId: 1
       }
       2: {
       	id: 2,
-        user_id: 2,
+        username: "",
         title: "other title",
         body: "enlightening",
-        book_id: 2
+        bookId: 2
       }
     }
   }
