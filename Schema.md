@@ -1,6 +1,6 @@
 # Schema Information
 
-### user
+`user`
 column name | data type | details
 | --------- | --------- | ------ |
 id | integer | not null, primary key
@@ -12,14 +12,14 @@ session_token | string | not null, indexed, unique
 created_at | datetime | not null
 updated_at | datetime | not null
 
-### shelf
+`shelf`
 column name | data type |  details
 | --------- | --------- | ------- | 
 id | integer | not null, primary key
 name | string | not null
 user_id | integer | not null, indexed, foreign key
 
-### book
+`book`
 column name | data type | details
 | --------- | --------- | ------ |
 id | integer | not null, primary key
@@ -27,14 +27,14 @@ title | string | not null
 author | string | not null
 img_url | string | not null
 
-### shelving
+`shelving`
 column name | data type | details
 | ----------| --------- | ------- |
 id | integer | primary key
 book_id | integer | not null, foreign key
 shelf_id | integer | not null, foreign key
 
-### reviews
+`reviews`
 column name | data type | details
 | --------- | --------- | ------ | 
 id | integer | not null, primary key
