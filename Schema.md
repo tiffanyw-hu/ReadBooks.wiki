@@ -16,7 +16,7 @@ updated_at | datetime | not null
 column name | data type |  details
 | --------- | --------- | ------- | 
 id | integer | not null, primary key
-name | string | not null
+name | string | not null, unique
 user_id | integer | not null, indexed, foreign key
 
 ### `book`
@@ -25,7 +25,7 @@ column name | data type | details
 id | integer | not null, primary key
 title | string | not null
 author | string | not null
-img_url | string | not null
+img_url | string | not null, unique
 
 ### `shelving`
 column name | data type | details
