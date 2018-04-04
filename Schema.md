@@ -26,6 +26,7 @@ id | integer | not null, primary key
 title | string | not null
 author | string | not null
 img_url | string | not null, unique
+description | string | not null
 
 ### `shelving`
 column name | data type | details
