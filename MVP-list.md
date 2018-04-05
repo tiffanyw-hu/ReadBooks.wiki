@@ -1,9 +1,10 @@
 # MVP List
 ReadBooks is a GoodReads clone, a platform where users are able to add bookshelves and sort books accordingly.
 
-## 1. Bookshelf/Reviews CRUD
+## 1. Bookshelf/Reviews/Status CRUD
 * Users can create, delete, and edit bookshelves 
 * Books can be added or deleted from shelves
+* Status of the book is based on the shelf it is shelved on 
 * Reviews can be created, deleted, and edited from books
 * Adequate styling
 * Smooth, bug-free navigation 
@@ -16,11 +17,7 @@ ReadBooks is a GoodReads clone, a platform where users are able to add bookshelv
 * Smooth, bug-free navigation 
 * Seeded with info to demonstrate this feature 
 
-## 3. 
+## 3. Heroku 
+[ReadBooks Heroku](https://readbooksapp.herokuapp.com/)
 
-* Books
-* Bookshelves
-* Reviews
-* Read Status (will read, have read, etc.)
-* Bonus: Search across multiple models
-* Bonus: Tags
+## 4. Complete ProductionREADME
