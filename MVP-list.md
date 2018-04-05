@@ -21,3 +21,7 @@ ReadBooks is a GoodReads clone, a platform where users are able to add bookshelv
 [ReadBooks Heroku](https://readbooksapp.herokuapp.com/)
 
 ## 4. Complete ProductionREADME
+
+## 5. Auth
+* Page is rendered based on user logged in status 
+* Users will be able to login and logout 
