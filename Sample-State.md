@@ -1,6 +1,6 @@
 ```js
 {
-entities: {
+ entities: {
     shelves : {
     	1: {
       	id: 1,
@@ -56,7 +56,7 @@ entities: {
       }
     }
   }
-session: {
+ session: {
     currentUser: {
       id: 2,
       username: "user1",
@@ -65,10 +65,10 @@ session: {
       shelfId: [],
     }
   }
-ui: {
+ ui: {
     loading: true/false
   },
-errors: {
+ errors: {
     session: ["Incorrect username/password combination"],
   }
 }
